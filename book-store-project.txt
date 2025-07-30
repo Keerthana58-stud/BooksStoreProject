@@ -1,0 +1,28 @@
+BOOK STORE PROJECT
+----------------------------------------------------------------
+
+Key functional requirements of our project
+
+Project Name: Online Book Store
+Project Features: 
+
+	User Side/ Client side:
+		Browse book by category
+		Search a Book
+		view a book details
+		add to cart
+		Place a order
+	Admin Side:
+		Manage a Book(CRUB)
+		view orders
+		view sales analytics(total sales, revenue, top selling books)
+-------------------------------------------------------------------------
+requirements.txt
+
+Django		# high level python framework
+pillow		# used for image processing
+
+------------------------------------------------------------------------
+Step 1: Create a Django project and app
+Create Project cmd: django-admin startproject OnlineBookStore
+	
