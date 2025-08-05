@@ -1,0 +1,16 @@
+# **MEDICAL DIAGNOSIS USING DL**
+
+
+
+**----------------------------------------------------------------------**
+
+
+
+This project uses a specialised AI, a Convolution Neural Network(CNN), to diagnosis medical conditions from images. It first prepares medical images using an image Data pipeline, then the AI through a model training lifecycle. After learning, the AI's "Knowledge" is , saved using persistence allowing it to be used later. Crucially, it also offers Explainable AI(XAI) with grad-CAM(Gradient-weighted Class Activation Mapping)) which shows why the AI made a diagnosis, highlighting the important parts of the image.
+
+
+
+###### **CNN**
+
+---> website: cnn superdatascience
+
